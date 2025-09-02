@@ -1,6 +1,6 @@
 #  # Lab 1 - *Task Squirrel*
 
-Submitted by: **Brianna Chung**
+Submitted by: **Brianna Chung Z23744895**
 
 **Name of your app** is an app that ... [TODO] 
 
