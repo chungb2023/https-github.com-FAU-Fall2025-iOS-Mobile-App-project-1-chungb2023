@@ -1,6 +1,6 @@
 #  # Lab 1 - *Task Squirrel*
 
-Submitted by: **Brianna Chung Z23744895**
+Submitted by: **Brianna Chung**
 
 **Name of your app** is an app that ... [TODO] 
 
@@ -26,8 +26,7 @@ The following **additional** features are implemented:
 - [X] Can add new tasks and name new tasks
 
 ## Gif
-    ?[Lab Demo](lab1.gif)
-    
+    ?[Lab 1 Demo](lab1.gif)
     
 
 ## Notes
