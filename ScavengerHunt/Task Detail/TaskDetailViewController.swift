@@ -65,6 +65,7 @@ class TaskDetailViewController: UIViewController {
 
     @IBAction func didTapAttachPhotoButton(_ sender: Any) {
         
+    
         // If authorized, show photo picker, otherwise request authorization.
         // If authorization denied, show alert with option to go to settings to update authorization.
         if PHPhotoLibrary.authorizationStatus(for: .readWrite) != .authorized {

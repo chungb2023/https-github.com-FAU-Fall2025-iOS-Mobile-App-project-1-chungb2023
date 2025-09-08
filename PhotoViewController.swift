@@ -3,8 +3,8 @@ import UIKit
 
 class PhotoViewController: UIViewController {
   
-    
     @IBOutlet weak var photoView: UIImageView!
+
     
     var task: Task!
 

@@ -1,10 +1,10 @@
-#  # Lab 1 - *Task Squirrel*
+# Project 1 - *Scavenger Hunt*
 
 Submitted by: **Brianna Chung Z23744895**
 
-**Name of your app** is an app that ... [TODO] 
+**ScavengerHunt** is an app that ...
 
-Time spent: **4** hours spent in total
+Time spent: **3** hours spent in total
 
 ## Required Features
 
@@ -23,15 +23,20 @@ The following **optional** features are implemented:
 The following **additional** features are implemented:
 
 - [ ] List anything else that you can get done to improve the app functionality!
-- [X] Can add new tasks and name new tasks
 
-## Gif
-    ?[Lab 1 Demo](lab1.gif)
-    
+## Video Walkthrough
+
+ ?[Project 1 Gif](Project 1.gif)
+
+[Guide]](https://www.youtube.com/watch?v=GA92eKlYio4) .
 
 ## Notes
 
 Describe any challenges encountered while building the app.
+
+* I had challenges trying to add the camera function which was unsuccessful.
+* When adding the UIImagePickerController, I accidently added it and tried putting the UIImagePickerController : UINavigationController so the user would be able to access the camera. The camera function still doesn't work but I was able to add new photos from the internet to the camera roll.
+* Another challange that I faced was trying to get the photo to have a loction when you "attach" a photo. I had quickly remembered that you can add a location to a photo in the camera roll to pinpoint the loaction. After I did that, I tried the task again and was able to have real locations attatched to the photos.
 
 ## License
 
@@ -48,5 +53,3 @@ Describe any challenges encountered while building the app.
     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
     See the License for the specific language governing permissions and
     limitations under the License.
-
-
